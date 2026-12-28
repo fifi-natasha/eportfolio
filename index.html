@@ -11,6 +11,17 @@
 .navbar{position:sticky;top:0;z-index:1000;backdrop-filter:blur(16px);background:rgba(248,246,239,.9);border-bottom:1px solid var(--line)}.nav-inner{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;color:var(--forest)}.mark{width:37px;height:37px;display:grid;place-items:center;border-radius:12px;color:white;background:var(--forest)}.links{display:flex;gap:5px}.links a{font-size:.85rem;font-weight:700;color:var(--muted);padding:10px 12px;border-radius:10px;transition:.2s}.links a:hover,.links a.active{color:var(--forest);background:var(--sage-light)}.menu{display:none;border:0;border-radius:10px;padding:9px 12px;background:var(--forest);color:white;font-size:1.15rem}
 .hero{padding:88px 0 80px;position:relative;overflow:hidden}.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;pointer-events:none}.hero:before{width:390px;height:390px;background:#a3b18a38;top:-130px;right:-80px}.hero:after{width:210px;height:210px;background:#e5ebddb9;bottom:-85px;left:-55px}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:55px;align-items:center;position:relative;z-index:1}.hero h1{margin:20px 0 12px}.hero h1 span{color:#748762}.subtitle{color:var(--forest);font-size:clamp(1.1rem,2vw,1.4rem);font-weight:700;margin-bottom:20px}.hero-copy{max-width:650px;font-size:1.07rem}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.tag{font-size:.76rem;font-weight:750;padding:6px 10px;background:white;border:1px solid var(--line);color:var(--forest);border-radius:99px}.profile{background:#ffffffc4;border:1px solid white;padding:29px;border-radius:28px;box-shadow:var(--shadow);transform:rotate(1deg);transition:.35s}.profile:hover{transform:rotate(0) translateY(-6px);box-shadow:var(--hover)}.avatar{width:78px;height:78px;border-radius:24px;display:grid;place-items:center;background:linear-gradient(135deg,var(--sage),var(--forest));color:white;font-size:1.8rem;font-weight:900;margin-bottom:20px}.label{color:#73835f;text-transform:uppercase;font-size:.73rem;font-weight:850;letter-spacing:.1em}.profile h3{margin:7px 0}.detail{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.88rem}.detail:last-child{border:0}.detail span{color:var(--muted)}.detail strong{color:var(--forest);text-align:right}
 .grid{display:grid;gap:22px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:repeat(2,1fr)}.card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 7px 22px #24372d0b;transition:transform .28s,box-shadow .28s,border-color .28s}.card:hover{transform:translateY(-7px);box-shadow:var(--hover);border-color:#74876280}.card p{margin-top:12px;font-size:.94rem}.top{display:flex;justify-content:space-between;gap:14px;margin-bottom:13px}.icon{width:46px;height:46px;border-radius:15px;background:var(--sage-light);display:grid;place-items:center;color:var(--forest);font-size:1.3rem;flex-shrink:0}.card-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.video{aspect-ratio:16/9;width:100%;border:0;border-radius:15px;background:#eeede3;margin:17px 0 8px}.placeholder{aspect-ratio:16/9;border-radius:15px;margin:17px 0 8px;display:grid;place-items:center;text-align:center;padding:20px;background:linear-gradient(135deg,var(--sage-light),#f4f1e8);color:var(--forest)}.placeholder strong{display:block;font-size:1.05rem}.placeholder span{font-size:.82rem;color:var(--muted)}.project{padding:0;overflow:hidden}.banner{min-height:150px;padding:26px;background:linear-gradient(135deg,#dce6d4,#f4f0e4);display:flex;align-items:flex-end}.logo{width:62px;height:62px;display:grid;place-items:center;border-radius:20px;background:var(--forest);color:white;font-size:1.6rem;font-weight:900;box-shadow:0 12px 25px #24372d29}.projectbody{padding:24px}.projectbody h3{margin:9px 0}.tech{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0}.tech span{padding:5px 9px;border-radius:8px;font-size:.74rem;font-weight:700;color:var(--forest);background:var(--sage-light)}
+.evidence-wrap{margin-top:48px}
+.evidence-heading{margin-bottom:12px}
+.evidence-intro{margin-bottom:24px;max-width:700px}
+.evidence-group{margin-top:30px}
+.evidence-group h3{margin-bottom:14px}
+.evidence-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.evidence-item{background:white;border:1px solid var(--line);border-radius:18px;padding:13px;box-shadow:0 7px 22px #24372d0b;min-width:0}
+.evidence-item img{display:block;width:100%;height:370px;object-fit:contain;object-position:center;background:#f3f1e9;border-radius:12px}
+.evidence-caption{display:block;margin-top:11px;color:var(--forest);font-size:.88rem;font-weight:750;line-height:1.4}
+@media(max-width:900px){.evidence-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.evidence-grid{grid-template-columns:1fr}.evidence-item img{height:420px}}
 .sdg{display:grid;grid-template-columns:.7fr 1.3fr;gap:30px;align-items:center;background:var(--forest);color:white;border-radius:28px;padding:38px}.sdg-number{font-size:clamp(4rem,8vw,6.5rem);font-weight:950;line-height:.9;color:#dde8d3;letter-spacing:-.07em}.sdg h3{color:white;font-size:1.7rem;margin:12px 0}.sdg p{color:#ffffffc7}.quote{background:var(--sage-light);border-radius:24px;padding:28px;border-left:5px solid var(--sage);margin-top:22px}.quote p{font-size:1.08rem;color:var(--forest)}.resources{list-style:none;margin:15px 0 0;padding:0}.resources li{padding:11px 0;border-bottom:1px solid var(--line);color:var(--muted)}.resources li:last-child{border:0}.resources a{color:var(--forest);font-weight:750;text-decoration:underline;text-decoration-color:var(--sage);text-underline-offset:3px}.timeline{position:relative;padding-left:30px}.timeline:before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:2px;background:var(--sage)}.item{position:relative;padding:0 0 27px 18px}.item:before{content:"";position:absolute;left:-27px;top:5px;width:13px;height:13px;border-radius:50%;background:var(--forest);border:3px solid var(--sage-light)}.item h3{font-size:1.05rem;margin-bottom:7px}.footer{background:var(--deep);color:white;padding:34px 0}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer p{color:#ffffffb5;font-size:.87rem}.back{color:white;font-weight:750;font-size:.88rem}
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:translateY(0)}.hero-content{animation:rise .8s ease both}.profile{animation:rise .9s .12s ease both}@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:35px}.profile{max-width:560px;transform:none}.three{grid-template-columns:repeat(2,1fr)}.sdg{grid-template-columns:1fr}}
@@ -187,6 +198,85 @@
 <a class="btn outline small" href="https://youtu.be/ey96wqoTzW4?si=rQy2phQ5LIwwJmb0" target="_blank" rel="noopener">Watch on YouTube ↗</a>
 </div>
 </article>
+
+
+<div class="evidence-wrap">
+  <div class="head reveal evidence-heading">
+    <span class="eyebrow">Visual evidence</span>
+    <h2>Lab Screenshots</h2>
+    <p class="evidence-intro">Screenshots showing the app interface and functionality demonstrated in each laboratory exercise.</p>
+  </div>
+
+  <div class="evidence-group reveal">
+    <h3>Lab 1 — UI Design</h3>
+    <div class="evidence-grid">
+      <figure class="evidence-item">
+        <img src="images/lab-01-home-screen.webp" alt="Lab 1 BantuKu home screen" loading="lazy">
+        <figcaption class="evidence-caption">Lab 1: BantuKu Home Screen</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="evidence-group reveal">
+    <h3>Lab 2 — Interaction</h3>
+    <div class="evidence-grid">
+      <figure class="evidence-item">
+        <img src="images/lab-02-search-assistance.webp" alt="Lab 2 home screen with search assistance" loading="lazy">
+        <figcaption class="evidence-caption">Lab 2: Home Screen with Search Assistance</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="evidence-group reveal">
+    <h3>Lab 3 — Material Design</h3>
+    <div class="evidence-grid">
+      <figure class="evidence-item">
+        <img src="images/lab-03-search-and-expanded-details.webp" alt="Lab 3 search interaction and expanded assistance details" loading="lazy">
+        <figcaption class="evidence-caption">Lab 3: Search Interaction and Expanded Assistance Details</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="evidence-group reveal">
+    <h3>Lab 4 — Navigation</h3>
+    <div class="evidence-grid">
+      <figure class="evidence-item">
+        <img src="images/lab-04-home-screen.webp" alt="Lab 4 BantuKu home screen" loading="lazy">
+        <figcaption class="evidence-caption">Lab 4: BantuKu Home Screen</figcaption>
+      </figure>
+      <figure class="evidence-item">
+        <img src="images/lab-04-aid-programmes.webp" alt="Lab 4 aid programmes screen" loading="lazy">
+        <figcaption class="evidence-caption">Lab 4: Aid Programmes Screen</figcaption>
+      </figure>
+      <figure class="evidence-item">
+        <img src="images/lab-04-apply-for-aid.webp" alt="Lab 4 apply for aid screen" loading="lazy">
+        <figcaption class="evidence-caption">Lab 4: Apply for Aid Screen</figcaption>
+      </figure>
+      <figure class="evidence-item">
+        <img src="images/lab-04-application-preview.webp" alt="Lab 4 application preview screen" loading="lazy">
+        <figcaption class="evidence-caption">Lab 4: Application Preview Screen</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="evidence-group reveal">
+    <h3>Lab 5 — Room Database</h3>
+    <div class="evidence-grid">
+      <figure class="evidence-item">
+        <img src="images/lab-05-apply-for-aid-validation.webp" alt="Lab 5 apply for aid form validation" loading="lazy">
+        <figcaption class="evidence-caption">Lab 5: Apply for Aid Form and Validation</figcaption>
+      </figure>
+      <figure class="evidence-item">
+        <img src="images/lab-05-application-preview-save.webp" alt="Lab 5 application preview with save application option" loading="lazy">
+        <figcaption class="evidence-caption">Lab 5: Application Preview and Save Application</figcaption>
+      </figure>
+      <figure class="evidence-item">
+        <img src="images/lab-05-my-applications.webp" alt="Lab 5 My Applications screen" loading="lazy">
+        <figcaption class="evidence-caption">Lab 5: My Applications — Saved Application</figcaption>
+      </figure>
+    </div>
+  </div>
+</div>
 
 </div>
 </div>
